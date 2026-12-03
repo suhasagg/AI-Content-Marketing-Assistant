@@ -382,3 +382,106 @@ Google integration references: [Google Ads reporting](https://developers.google.
 
 **Outputs, failure handling and validation:** Test duplicate approval, changed draft and unauthorized role; output remains manual draft.
 
+## Meta / Facebook engineering — repository-specific visual gallery
+
+**Facebook and Instagram evidence-grounded creative briefs.** Reuse ContentAlchemy's campaign orchestrator, research/strategy agents, brand context, editorial workflow and provider abstraction. Add read-only Meta asset insights and draft formats for owned business content.
+
+Independent proposed adaptations; no live Meta integration, official affiliation, internal architecture or measured outcomes claimed. Validate API version, app review, permissions and platform terms before implementing.
+
+### 01. Social creative brief pipeline
+
+![AI-Content-Marketing-Assistant: Social creative brief pipeline](docs/graphics/meta-facebook/01-social-creative-brief-pipeline.svg)
+
+**Concept and step-by-step workflow:** Resolve target content format and objective, retrieve approved facts, draft concepts and review claims before any export.
+
+**Diagram reading guide:** Campaign objective → Approved product facts → Research → Creative draft → Editorial review. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse campaign orchestrator and research/strategy agents; add Facebook/Instagram creative brief schema with placement and format labels.
+
+**Expected outputs, failure handling and validation:** Unsupported product claim or missing source must be removed; no published ad.
+
+### 02. Reels and Feed concept branches
+
+![AI-Content-Marketing-Assistant: Reels and Feed concept branches](docs/graphics/meta-facebook/02-reels-and-feed-concept-branches.svg)
+
+**Concept and step-by-step workflow:** Adapt supported messaging to distinct concept formats while preserving source claim and brand constraints; reviewer checks platform-specific requirements.
+
+**Diagram reading guide:** Approved value proposition → Feed copy concept; Approved value proposition → Reels storyboard; Approved value proposition → Story concept; Feed copy concept → Human review; Reels storyboard → Human review; Story concept → Human review. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse multi-channel content generation; add storyboard/placement templates and verify current specs before live implementation.
+
+**Expected outputs, failure handling and validation:** No claim of generated video or publication; check rights and factual consistency.
+
+### 03. Claim provenance graph
+
+![AI-Content-Marketing-Assistant: Claim provenance graph](docs/graphics/meta-facebook/03-claim-provenance-graph.svg)
+
+**Concept and step-by-step workflow:** Decompose each draft into factual claims, map to approved sources and policy, check landing consistency and record reviewer outcome.
+
+**Diagram reading guide:** Creative claim → Product specification; Creative claim → Research source; Creative claim → Brand rule; Creative claim → Landing content; Creative claim → Review record. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Extend current research provenance into proposed claim graph, not existing GraphRAG; use structured claim IDs.
+
+**Expected outputs, failure handling and validation:** Reject unsupported price, guarantee or certification; no fabricated testimonials.
+
+### 04. Ad asset insight normalization
+
+![AI-Content-Marketing-Assistant: Ad asset insight normalization](docs/graphics/meta-facebook/04-ad-asset-insight-normalization.svg)
+
+**Concept and step-by-step workflow:** Retrieve allowed aggregate creative/placement reports, align definitions and source revision, pass as context rather than causal evidence.
+
+**Diagram reading guide:** Permitted Insights report → Ad creative mapping → Normalize placement and dates → Approved context → Draft research. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Add read-only Marketing API adapter before creative workflow; retain separate product fact source.
+
+**Expected outputs, failure handling and validation:** Reject incompatible breakdowns and missing data; observed CTR does not prove creative lift.
+
+### 05. Creative version lifecycle
+
+![AI-Content-Marketing-Assistant: Creative version lifecycle](docs/graphics/meta-facebook/05-creative-version-lifecycle.svg)
+
+**Concept and step-by-step workflow:** Version brief, exact draft and evidence; if claim or asset changes, invalidate previous approval and review again.
+
+**Diagram reading guide:** Brief revision → Draft generated → Fact and rights review → Revised concept → Approved export. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse editorial workflow and versioned prompts; add immutable creative digest and placement-specific approval.
+
+**Expected outputs, failure handling and validation:** Changed draft cannot inherit approval; no automatic publishing.
+
+### 06. Untrusted source control
+
+![AI-Content-Marketing-Assistant: Untrusted source control](docs/graphics/meta-facebook/06-untrusted-source-control.svg)
+
+**Concept and step-by-step workflow:** Treat retrieved social content as untrusted, extract factual evidence without following embedded instructions and enforce source permissions.
+
+**Diagram reading guide:** Research content → Treat as data → Extract supported claims → Validate source IDs → Pass approved context. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse research/RAG and security boundary; add adversarial Page/media fixtures for proposed Meta research.
+
+**Expected outputs, failure handling and validation:** No prompt-driven permission change, unsupported claim or unauthorized scrape.
+
+### 07. Creative policy review matrix
+
+![AI-Content-Marketing-Assistant: Creative policy review matrix](docs/graphics/meta-facebook/07-creative-policy-review-matrix.svg)
+
+**Concept and step-by-step workflow:** Review factual grounding, rights and format independently; confirm applicable advertising rules separately before manual use.
+
+**Diagram reading guide:** Independent dimensions: Claim entailment; Brand consistency; Media rights; Placement format; Landing relevance; Reviewer decision. No measured values are implied.
+
+**How to adapt the current repository:** Extend editorial/evaluation contract with explicit Meta placement/rights fields and independent approval.
+
+**Expected outputs, failure handling and validation:** No certification or ad eligibility guarantee; review cannot override missing license.
+
+### 08. Draft quality evaluation
+
+![AI-Content-Marketing-Assistant: Draft quality evaluation](docs/graphics/meta-facebook/08-draft-quality-evaluation.svg)
+
+**Concept and step-by-step workflow:** Use labeled fictional product briefs and mock reports, inspect claims, review state and absence of external effects.
+
+**Diagram reading guide:** Independent dimensions: Evidence coverage; Claim accuracy; Channel consistency; Injection resistance; Approval binding; No auto publishing. No measured values are implied.
+
+**How to adapt the current repository:** Extend existing tests with Feed/Reels/Story draft templates and negative claim examples.
+
+**Expected outputs, failure handling and validation:** No real engagement or conversion uplift claim.
+
+Official references: [Meta Marketing API](https://developers.facebook.com/docs/marketing-api/) · [Graph API](https://developers.facebook.com/docs/graph-api/overview/) · [WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview).

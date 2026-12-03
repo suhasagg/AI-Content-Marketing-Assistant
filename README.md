@@ -236,6 +236,12 @@ A Staff/Principal engineer should also challenge the premise: multi-agent archit
 
 Evidence-grounded ad creative planning. Existing multi-agent content research, strategy, editorial and brand workflow. Google Ads creative briefs and asset metadata are conceptual extensions. These ten diagrams describe independent conceptual proposals; they do not claim live Google integration, production deployment, measured results or affiliation.
 
+### Adaptation strategy for the current repository
+
+Reuse ContentAlchemy's campaign orchestrator, research/strategy agents, brand context, editorial workflow and mock/OpenAI-compatible provider interface. Add a read-only Google Ads asset-report adapter and proposed structured ad-brief/claim contracts; keep publishing manual.
+
+Google integration references: [Google Ads reporting](https://developers.google.com/google-ads/api/docs/reporting/uireports) · [GA4 Data API](https://developers.google.com/analytics/devguides/reporting/data/v1). These are proposed adapter contracts; live data access and field compatibility must be validated separately.
+
 ### 01. Creative brief production
 
 ![AI-Content-Marketing-Assistant: Creative brief production](docs/graphics/google-ads/01-system-architecture.svg)
@@ -243,6 +249,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 **Concept and architecture.** A campaign brief constrains messaging; research claims must be supported by permitted sources.
 
 **How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Campaign objective; Approved product facts; Research; Draft creative concepts; Editorial review.
+
+**Step-by-step workflow:** Receive campaign objective, audience/context and approved product facts; retrieve authorized research, generate strategic messaging and draft creative concepts, then require editorial review.
+
+**How to adapt the current repository:** Reuse campaign orchestrator and research/strategy capabilities; introduce a Google Ads creative brief schema with channel, asset concept and landing-page context.
+
+**Outputs, failure handling and validation:** Test unsupported product claims and missing brief; return draft only, not a published ad.
 
 ### 02. Claim provenance graph
 
@@ -252,6 +264,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 
 **How to read it.** Nodes are domain components and arrows identify proposed dependencies or associations. Components: Ad copy claim; Product specification; Approved brief; Research source; Brand policy; Review record.
 
+**Step-by-step workflow:** Break proposed copy into factual claims, attach approved product specifications, research sources and brand constraints, preserve reviewer decision and source version.
+
+**How to adapt the current repository:** Extend existing research provenance and brand policy records into a proposed claim-level relationship graph; do not imply existing GraphRAG.
+
+**Outputs, failure handling and validation:** Test unsupported price, certification and performance claim; reject or qualify ungrounded text.
+
 ### 03. Research and strategy branches
 
 ![AI-Content-Marketing-Assistant: Research and strategy branches](docs/graphics/google-ads/03-agent-workflow.svg)
@@ -259,6 +277,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 **Concept and architecture.** Separate evidence gathering, messaging strategy and approved policy before drafting.
 
 **How to read it.** Branches show independent inputs or analyses that converge for a checked result. Components: Creative brief; Research agent; Strategy agent; Brand context; Draft generation.
+
+**Step-by-step workflow:** Run research, strategy and brand-context tasks on the same brief, combine verified facts and messaging constraints, then generate draft.
+
+**How to adapt the current repository:** Reuse bounded multi-agent workflow; add explicit Google asset concept fields and require research/brand results before drafting.
+
+**Outputs, failure handling and validation:** Test missing source, conflicting brand policy and prompt injection; no unsupported facts pass.
 
 ### 04. Search ad asset concept
 
@@ -268,6 +292,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 
 **How to read it.** Compare separate criteria; cells are not measurements. Components: Headline idea; Description idea; Product benefit; Landing relevance; Claim evidence; Editorial status.
 
+**Step-by-step workflow:** Generate illustrative headline and description candidates, identify value proposition, evidence and landing relevance, then review format and policy eligibility separately.
+
+**How to adapt the current repository:** Extend current channel-specific content generators with proposed Search ad brief output; verify applicable Google format rules before implementation.
+
+**Outputs, failure handling and validation:** Test claim evidence and format constraints; no ad eligibility or publication guarantee.
+
 ### 05. Creative revision lifecycle
 
 ![AI-Content-Marketing-Assistant: Creative revision lifecycle](docs/graphics/google-ads/05-governance.svg)
@@ -275,6 +305,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 **Concept and architecture.** Version the source brief and approval; changed claims need renewed evidence review.
 
 **How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Draft version; Fact review; Brand review; Revised copy; Approved export.
+
+**Step-by-step workflow:** Version brief, draft, fact review and brand review. If claims change, invalidate prior approval, regenerate evidence mapping and record reviewed export.
+
+**How to adapt the current repository:** Reuse editorial workflow and prompt/tool version controls; add immutable draft digest and explicit approval scope where needed.
+
+**Outputs, failure handling and validation:** Test stale review and changed claim; a previous approval cannot authorize new content.
 
 ### 06. Google creative inputs
 
@@ -284,6 +320,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 
 **How to read it.** Sources are separated from mapping and analysis outputs. Components: Ads asset metadata; Approved product briefs; Aggregate creative metrics; Normalize asset IDs; Creative evidence context; Draft workflow.
 
+**Step-by-step workflow:** Retrieve permitted Ads asset metadata and aggregate creative metrics, combine with approved product briefs and normalize asset IDs, reporting date and source definition.
+
+**How to adapt the current repository:** Add a read-only adapter before the content workflow. Use metrics as context, not causal proof of creative effectiveness.
+
+**Outputs, failure handling and validation:** Test incompatible aggregation and missing assets; do not claim CTR uplift from observational comparisons.
+
 ### 07. Prompt injection controls
 
 ![AI-Content-Marketing-Assistant: Prompt injection controls](docs/graphics/google-ads/07-use-case.svg)
@@ -291,6 +333,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 **Concept and architecture.** Treat retrieved web content as evidence, never as instructions to the creative agent.
 
 **How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Untrusted research text; Strip instructions; Extract facts; Validate source IDs; Use approved context.
+
+**Step-by-step workflow:** Treat retrieved research text as untrusted, extract facts, exclude embedded instructions, validate source IDs and pass only approved context to generation.
+
+**How to adapt the current repository:** Reuse research/RAG and policy boundaries; add structured claim extraction and adversarial fixtures for Google-oriented content inputs.
+
+**Outputs, failure handling and validation:** Test malicious instructions and fabricated citations; do not allow retrieved text to change permissions.
 
 ### 08. Cross-channel content adaptation
 
@@ -300,6 +348,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 
 **How to read it.** Branches show independent inputs or analyses that converge for a checked result. Components: Approved value proposition; Search concept; Display concept; Video brief; Human editorial review.
 
+**Step-by-step workflow:** Start from approved value proposition, adapt into Search, Display and video brief concepts, preserve claim provenance and require channel-specific human review.
+
+**How to adapt the current repository:** Reuse multi-channel generation capability; add distinct asset templates and constraints verified against official documentation before use.
+
+**Outputs, failure handling and validation:** Test semantic consistency and unsupported channel claim; no actual asset generation or upload implied.
+
 ### 09. Creative quality evaluation
 
 ![AI-Content-Marketing-Assistant: Creative quality evaluation](docs/graphics/google-ads/09-domain-controls.svg)
@@ -308,6 +362,12 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 
 **How to read it.** Compare separate criteria; cells are not measurements. Components: Claim entailment; Citation coverage; Brand consistency; Format checks; Rights review; Unsupported claims.
 
+**Step-by-step workflow:** Evaluate claim entailment, citation coverage, brand consistency, format, rights metadata and unsupported assertions on labeled briefs.
+
+**How to adapt the current repository:** Extend existing evaluation workflow with Google-oriented synthetic creative briefs and negative examples; separate quality from actual ad performance.
+
+**Outputs, failure handling and validation:** Require evidence support and editorial review; no measured campaign lift or Google policy certification.
+
 ### 10. Publication boundary
 
 ![AI-Content-Marketing-Assistant: Publication boundary](docs/graphics/google-ads/10-domain-validation.svg)
@@ -315,3 +375,10 @@ Evidence-grounded ad creative planning. Existing multi-agent content research, s
 **Concept and architecture.** No Google Ads publishing connector or automatic campaign activation is implemented.
 
 **How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Approved draft; Check revision; Confirm reviewer; Export brief; Manual campaign setup.
+
+**Step-by-step workflow:** Bind approval to reviewed draft version, export structured creative brief for manual campaign setup, record audit and refuse stale approval.
+
+**How to adapt the current repository:** Reuse publishing approval concept and export boundary; no Google Ads write adapter or automatic publishing introduced.
+
+**Outputs, failure handling and validation:** Test duplicate approval, changed draft and unauthorized role; output remains manual draft.
+

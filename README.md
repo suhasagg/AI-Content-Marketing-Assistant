@@ -232,38 +232,86 @@ A Staff/Principal engineer should also challenge the premise: multi-agent archit
 ## 27. Portfolio
 **ContentAlchemy — Multi-Agent Generative AI Content Platform:** Designed a production-oriented, multi-agent content system with research-grounded RAG, brand/SEO policy gates, multi-channel generation, independent evaluation, provider abstraction, observability and Kubernetes deployment. Architecture emphasizes provenance, prompt-injection resistance, tenant isolation, bounded agent workflows, quality regression testing and token-aware cost/capacity controls.
 
-## Google Ads engineering — detailed visual reference gallery
+## Google Ads engineering — repository-specific visual design gallery
 
-Eight conceptual diagrams describe proposed Google Ads extensions. Existing project capabilities remain as documented; proposed graphs, connectors and cloud services are not claims of implementation, benchmark results or affiliation.
+Evidence-grounded ad creative planning. Existing multi-agent content research, strategy, editorial and brand workflow. Google Ads creative briefs and asset metadata are conceptual extensions. These ten diagrams describe independent conceptual proposals; they do not claim live Google integration, production deployment, measured results or affiliation.
 
-### End-to-end reference architecture
+### 01. Creative brief production
 
-![End-to-end reference architecture](docs/graphics/google-ads/01-system-architecture.svg)
+![AI-Content-Marketing-Assistant: Creative brief production](docs/graphics/google-ads/01-system-architecture.svg)
 
-### Typed advertising knowledge graph
+**Concept and architecture.** A campaign brief constrains messaging; research claims must be supported by permitted sources.
 
-![Typed advertising knowledge graph](docs/graphics/google-ads/02-knowledge-graph.svg)
+**How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Campaign objective; Approved product facts; Research; Draft creative concepts; Editorial review.
 
-### Bounded multi-agent reasoning
+### 02. Claim provenance graph
 
-![Bounded multi-agent reasoning](docs/graphics/google-ads/03-agent-workflow.svg)
+![AI-Content-Marketing-Assistant: Claim provenance graph](docs/graphics/google-ads/02-knowledge-graph.svg)
 
-### Data ingestion and freshness
+**Concept and architecture.** Keep each claim linked to evidence and approval; do not invent performance, prices or certifications.
 
-![Data ingestion and freshness](docs/graphics/google-ads/04-data-pipeline.svg)
+**How to read it.** Nodes are domain components and arrows identify proposed dependencies or associations. Components: Ad copy claim; Product specification; Approved brief; Research source; Brand policy; Review record.
 
-### Security and human approval
+### 03. Research and strategy branches
 
-![Security and human approval](docs/graphics/google-ads/05-governance.svg)
+![AI-Content-Marketing-Assistant: Research and strategy branches](docs/graphics/google-ads/03-agent-workflow.svg)
 
-### Retrieval, reasoning and SLO plan
+**Concept and architecture.** Separate evidence gathering, messaging strategy and approved policy before drafting.
 
-![Retrieval, reasoning and SLO plan](docs/graphics/google-ads/06-evaluation.svg)
+**How to read it.** Branches show independent inputs or analyses that converge for a checked result. Components: Creative brief; Research agent; Strategy agent; Brand context; Draft generation.
 
-### Advertising decision walkthrough
+### 04. Search ad asset concept
 
-![Advertising decision walkthrough](docs/graphics/google-ads/07-use-case.svg)
+![AI-Content-Marketing-Assistant: Search ad asset concept](docs/graphics/google-ads/04-data-pipeline.svg)
 
-### Google Cloud deployment blueprint
+**Concept and architecture.** Illustrative asset candidates are not published ads; applicable length and policy rules require verification.
 
-![Google Cloud deployment blueprint](docs/graphics/google-ads/08-cloud-deployment.svg)
+**How to read it.** Compare separate criteria; cells are not measurements. Components: Headline idea; Description idea; Product benefit; Landing relevance; Claim evidence; Editorial status.
+
+### 05. Creative revision lifecycle
+
+![AI-Content-Marketing-Assistant: Creative revision lifecycle](docs/graphics/google-ads/05-governance.svg)
+
+**Concept and architecture.** Version the source brief and approval; changed claims need renewed evidence review.
+
+**How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Draft version; Fact review; Brand review; Revised copy; Approved export.
+
+### 06. Google creative inputs
+
+![AI-Content-Marketing-Assistant: Google creative inputs](docs/graphics/google-ads/06-evaluation.svg)
+
+**Concept and architecture.** Use read-only reports; performance associations do not establish causal creative lift.
+
+**How to read it.** Sources are separated from mapping and analysis outputs. Components: Ads asset metadata; Approved product briefs; Aggregate creative metrics; Normalize asset IDs; Creative evidence context; Draft workflow.
+
+### 07. Prompt injection controls
+
+![AI-Content-Marketing-Assistant: Prompt injection controls](docs/graphics/google-ads/07-use-case.svg)
+
+**Concept and architecture.** Treat retrieved web content as evidence, never as instructions to the creative agent.
+
+**How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Untrusted research text; Strip instructions; Extract facts; Validate source IDs; Use approved context.
+
+### 08. Cross-channel content adaptation
+
+![AI-Content-Marketing-Assistant: Cross-channel content adaptation](docs/graphics/google-ads/08-cloud-deployment.svg)
+
+**Concept and architecture.** Adapt the same evidence-backed claim to channel formats; verify platform eligibility separately.
+
+**How to read it.** Branches show independent inputs or analyses that converge for a checked result. Components: Approved value proposition; Search concept; Display concept; Video brief; Human editorial review.
+
+### 09. Creative quality evaluation
+
+![AI-Content-Marketing-Assistant: Creative quality evaluation](docs/graphics/google-ads/09-domain-controls.svg)
+
+**Concept and architecture.** Measure drafting quality with labeled briefs; no real ad performance uplift is claimed.
+
+**How to read it.** Compare separate criteria; cells are not measurements. Components: Claim entailment; Citation coverage; Brand consistency; Format checks; Rights review; Unsupported claims.
+
+### 10. Publication boundary
+
+![AI-Content-Marketing-Assistant: Publication boundary](docs/graphics/google-ads/10-domain-validation.svg)
+
+**Concept and architecture.** No Google Ads publishing connector or automatic campaign activation is implemented.
+
+**How to read it.** Read the ordered stages from left to right; preserve evidence and state. Components: Approved draft; Check revision; Confirm reviewer; Export brief; Manual campaign setup.

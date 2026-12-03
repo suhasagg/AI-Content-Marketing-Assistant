@@ -485,3 +485,83 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 **Expected outputs, failure handling and validation:** No real engagement or conversion uplift claim.
 
 Official references: [Meta Marketing API](https://developers.facebook.com/docs/marketing-api/) · [Graph API](https://developers.facebook.com/docs/graph-api/overview/) · [WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview).
+
+## Netflix engineering — repository-specific visual gallery
+
+**Title promotion and editorially reviewed creative briefs.** Reuse ContentAlchemy campaign orchestrator, research and strategy agents, brand controls, evidence and editorial approval. Generate proposals for fictional or licensed titles, not official Netflix campaigns.
+
+Independent proposed adaptations inspired by public engineering writing; no private Netflix access, deployed integration, certification or measured results. Examples use fictional or appropriately licensed data.
+
+### 01. Title launch campaign brief
+
+![AI-Content-Marketing-Assistant: Title launch campaign brief](docs/graphics/netflix/01-title-launch-campaign-brief.svg)
+
+**Concept and step-by-step architecture:** Resolve fictional title and campaign objective, collect authorized research and generate creative concepts grounded in source facts. Preserve conflicting evidence.
+
+**Diagram reading guide:** Approved title facts → Creative concept; Marketing objective → Creative concept; Research evidence → Creative concept; Creative concept → Editorial review. Arrows represent proposed processing dependencies; conditions and joins follow the workflow above.
+
+**How to adapt the current repository:** Reuse campaign orchestrator and strategy/research specialists; add title launch brief schema and source fact registry.
+
+**Expected outputs, failure handling and validation:** Reject fabricated cast, release date or streaming availability; no real campaign activation.
+
+### 02. Promotional canvas variants
+
+![AI-Content-Marketing-Assistant: Promotional canvas variants](docs/graphics/netflix/02-promotional-canvas-variants.svg)
+
+**Concept and step-by-step architecture:** Create format-specific drafts without changing approved facts, review tone and visual constraints, keep asset generation separate from textual planning.
+
+**Diagram reading guide:** Approved title message → Short video concept; Approved title message → Poster copy; Approved title message → Social caption; Short video concept → Editorial consistency check; Poster copy → Editorial consistency check; Social caption → Editorial consistency check. Arrows represent proposed processing dependencies; conditions and joins follow the workflow above.
+
+**How to adapt the current repository:** Reuse multi-channel generation and visual briefs; add preview/poster/caption templates and title-specific restrictions.
+
+**Expected outputs, failure handling and validation:** No unauthorized images or automatic posting; actual rendered media not claimed.
+
+### 03. Spoiler and claim evidence graph
+
+![AI-Content-Marketing-Assistant: Spoiler and claim evidence graph](docs/graphics/netflix/03-spoiler-and-claim-evidence-graph.svg)
+
+**Concept and step-by-step architecture:** Validate each claim against authorized synopsis or scene evidence; enforce spoiler policy and mark unsupported claims for correction.
+
+**Diagram reading guide:** Draft claim → Approved synopsis; Draft claim → Permitted scene reference; Draft claim → Spoiler policy; Approved synopsis → Review verdict; Permitted scene reference → Review verdict; Spoiler policy → Review verdict. Arrows represent proposed processing dependencies; conditions and joins follow the workflow above.
+
+**How to adapt the current repository:** Extend provenance model with title/scene references and explicit spoiler classification; graph projection proposed, not current implementation.
+
+**Expected outputs, failure handling and validation:** Unknown scene detail omitted; test invented plot and disallowed spoiler.
+
+### 04. Localization brief branches
+
+![AI-Content-Marketing-Assistant: Localization brief branches](docs/graphics/netflix/04-localization-brief-branches.svg)
+
+**Concept and step-by-step architecture:** Adapt language and cultural context using approved localized title facts; preserve original narrative intent and verify rights/territory restrictions.
+
+**Diagram reading guide:** Approved campaign concept → Territory A adaptation; Approved campaign concept → Territory B adaptation; Territory A adaptation → Rights and language checks; Territory B adaptation → Rights and language checks; Rights and language checks → Reviewed drafts. Arrows represent proposed processing dependencies; conditions and joins follow the workflow above.
+
+**How to adapt the current repository:** Reuse channel/brand context and editorial workflow; add market-specific terminology, translation review and exact asset version.
+
+**Expected outputs, failure handling and validation:** Missing localized title or rights blocks export; no official Netflix language assets.
+
+### 05. Creative research feedback
+
+![AI-Content-Marketing-Assistant: Creative research feedback](docs/graphics/netflix/05-creative-research-feedback.svg)
+
+**Concept and step-by-step architecture:** Use permitted aggregate study to generate testable creative hypothesis, align denominators and distinguish association from causal evidence.
+
+**Diagram reading guide:** Authorized aggregate study → Metric compatibility; Metric compatibility → Explicit insight hypothesis; Explicit insight hypothesis → New draft proposal; New draft proposal → Independent review. Arrows represent proposed processing dependencies; conditions and joins follow the workflow above.
+
+**How to adapt the current repository:** Add synthetic asset-performance report adapter before strategy agent; keep factual title source independent.
+
+**Expected outputs, failure handling and validation:** No claimed viewing uplift or proprietary personalization data.
+
+### 06. Title promotion quality gate
+
+![AI-Content-Marketing-Assistant: Title promotion quality gate](docs/graphics/netflix/06-title-promotion-quality-gate.svg)
+
+**Concept and step-by-step architecture:** Evaluate evidence, spoiler handling and actual approval state independently of creative style; inspect no external publication occurs.
+
+**Diagram reading guide:** Synthetic title brief → Claim grounding; Synthetic title brief → Brand and spoiler check; Synthetic title brief → Rights and approval; Claim grounding → Release report; Brand and spoiler check → Release report; Rights and approval → Release report. Arrows represent proposed processing dependencies; conditions and joins follow the workflow above.
+
+**How to adapt the current repository:** Extend existing mock provider and tests with fictional title briefs, conflicting sources and denied media fixtures.
+
+**Expected outputs, failure handling and validation:** No live Netflix marketing or measured engagement.
+
+Public inspiration: [Netflix Technology Blog](https://netflixtechblog.com/https-medium-com-netflixtechblog-engineering-to-improve-marketing-effectiveness-part-2-7dd933974f5e). The diagrams are independent application proposals, not a reproduction of Netflix's architecture.
